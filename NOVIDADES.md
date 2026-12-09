@@ -5,15 +5,18 @@ O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atual
 
 ## 08/12/2026 · 0.1.0
 ### pt
-- **Jogável no Windows (em desenvolvimento):** a abertura, os filmes, a cena de Paris e o início do jogo no templo Honnoji rodam com o motor PS2 0.1.43, com imagem e som. Nos testes, salvar no espelho de save e carregar pelo menu principal funcionaram, e o save state salva e carrega. Ainda em teste: Linux e o restante do jogo.
+- **Jogável no Windows (em desenvolvimento):** a abertura, os filmes, a cena de Paris e o início do jogo no templo Honnoji rodam com o motor PS2 0.1.43, com imagem e som. Nos testes, salvar no espelho de save e carregar pelo menu principal funcionaram, e o save state salva e carrega. Ainda em teste: o restante do jogo.
+- **Linux / SteamOS (em desenvolvimento):** pelo Proton, num portátil com Linux (Legion Go S), gera do zero, roda a abertura e a cena de Paris com som, e o save state salva e carrega. O salvamento no espelho ainda não foi testado no Linux.
 - **Defeito conhecido:** depois de carregar um save pelo menu principal, o fundo da tela de salvar aparece listrado; o salvamento funciona.
 - O gerador traduz também os 188 blocos de código que o jogo carrega do disco para cada área (de `IMAGE.AFS`, tirados da sua ISO), por isso a geração demora mais que nos outros ports.
 ### en
-- **Playable on Windows (in development):** the intro, the movies, the Paris scene and the start of the game at Honnoji temple run with PS2 engine 0.1.43, with picture and sound. In testing, saving at the save mirror and loading from the main menu worked, and save states save and load. Still being tested: Linux and the rest of the game.
+- **Playable on Windows (in development):** the intro, the movies, the Paris scene and the start of the game at Honnoji temple run with PS2 engine 0.1.43, with picture and sound. In testing, saving at the save mirror and loading from the main menu worked, and save states save and load. Still being tested: the rest of the game.
+- **Linux / SteamOS (in development):** through Proton, on a Linux handheld (Legion Go S), it generates from scratch, runs the intro and the Paris scene with sound, and save states save and load. Saving at the mirror has not been tested on Linux yet.
 - **Known issue:** after loading a save from the main menu, the save screen background looks striped; saving still works.
 - The generator also translates the 188 code blocks the game loads from the disc for each area (from `IMAGE.AFS`, taken from your ISO), so generation takes longer than in the other ports.
 ### es
-- **Jugable en Windows (en desarrollo):** la introducción, los videos, la escena de París y el comienzo del juego en el templo Honnoji funcionan con el motor PS2 0.1.43, con imagen y sonido. En las pruebas, guardar en el espejo de guardado y cargar desde el menú principal funcionaron, y el save state guarda y carga. Aún en prueba: Linux y el resto del juego.
+- **Jugable en Windows (en desarrollo):** la introducción, los videos, la escena de París y el comienzo del juego en el templo Honnoji funcionan con el motor PS2 0.1.43, con imagen y sonido. En las pruebas, guardar en el espejo de guardado y cargar desde el menú principal funcionaron, y el save state guarda y carga. Aún en prueba: el resto del juego.
+- **Linux / SteamOS (en desarrollo):** con Proton, en una portátil con Linux (Legion Go S), se genera desde cero, funcionan la introducción y la escena de París con sonido, y el save state guarda y carga. Guardar en el espejo todavía no se probó en Linux.
 - **Defecto conocido:** después de cargar una partida desde el menú principal, el fondo de la pantalla de guardar aparece con rayas; el guardado funciona.
 - El generador también traduce los 188 bloques de código que el juego carga del disco para cada zona (de `IMAGE.AFS`, tomados de tu ISO), por eso la generación tarda más que en los otros ports.
 

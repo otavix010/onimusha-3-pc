@@ -6,7 +6,7 @@
   <a href="https://github.com/otavix010/onimusha-3-pc/commits/main"><img alt="Última atualização" src="https://img.shields.io/github/last-commit/otavix010/onimusha-3-pc?label=%C3%BAltima%20atualiza%C3%A7%C3%A3o"></a>
   <a href="https://github.com/otavix010/otavix-launcher/releases/latest"><img alt="Baixar o Otavix Launcher" src="https://img.shields.io/badge/Otavix%20Launcher-baixar-b00020"></a>
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%2F11-0078d4">
-  <img alt="Linux / SteamOS: ainda não testado" src="https://img.shields.io/badge/Linux%20%2F%20SteamOS-ainda%20n%C3%A3o%20testado-lightgrey">
+  <img alt="Linux / SteamOS: em desenvolvimento" src="https://img.shields.io/badge/Linux%20%2F%20SteamOS-em%20desenvolvimento-e0a000">
   <img alt="Em desenvolvimento" src="https://img.shields.io/badge/situa%C3%A7%C3%A3o-em%20desenvolvimento-f5a623">
 </p>
 
@@ -32,8 +32,8 @@ Jogável nos nossos testes com o motor 0.1.43: a abertura, os filmes, a cena de 
 
 | | **Windows** | **Linux / SteamOS** |
 |---|---|---|
-| Situação | **em desenvolvimento** (este port) | **ainda não testado** |
-| Como jogar | `gerar.cmd` e `jogar.cmd` | `scripts/linux/gerar.sh --iso <sua ISO>` e `jogar.sh` (pelo Proton; ainda não testado com este jogo) |
+| Situação | **em desenvolvimento** (este port) | **em desenvolvimento** (pelo Proton) |
+| Como jogar | `gerar.cmd` e `jogar.cmd` | `scripts/linux/gerar.sh --iso <sua ISO>` e `jogar.sh` |
 
 ## Desempenho medido
 
@@ -44,7 +44,7 @@ FPS no motor publicado, sem a resolução interna (1x). **Só colocamos o que fo
 | **PC 1** | Ryzen 7 9800X3D | RTX 5080 | 60 no pátio do Honnoji; 30 em frente ao salão principal; 20 na cena de Paris da abertura |
 | **PC 2** | Core i5-11400F | RX 9060 XT | não medido |
 | **Notebook** | Core i5-10300H (4/8) | GTX 1650 | não medido |
-| **Portátil** | Legion Go S (Linux) | Radeon 780M | não medido |
+| **Portátil** | Legion Go S (Linux) | Radeon 780M | roda pelo Proton: ~15 na cena de Paris da abertura (motor 0.1.43) |
 
 ## Como gerar
 
@@ -56,7 +56,7 @@ winget install Microsoft.VisualStudio.2022.BuildTools --override "--quiet --wait
 ```
 Baixe este repositório (botão *Code > Download ZIP*, ou `git clone`) numa pasta **sem espaços no caminho**, deixe uns 8 GB livres, clique duas vezes em **`gerar.cmd`**, escolha a ISO e jogue com **`jogar.cmd`**. O gerador baixa sozinho o motor do port (pacote pronto, conferido pelo SHA-256) e o FFmpeg (LGPL).
 
-**3. No Linux / SteamOS** (ainda não testado com este jogo), instale o GE-Proton na Steam e abra a Steam uma vez; depois gere com `scripts/linux/gerar.sh --iso <sua ISO>` e jogue com `jogar.sh`.
+**3. No Linux / SteamOS**, instale o GE-Proton na Steam (testado: GE-Proton 11; outros Proton podem funcionar, mas não foram testados) e abra a Steam uma vez; depois gere com `scripts/linux/gerar.sh --iso <sua ISO>` e jogue com `jogar.sh`. Na primeira vez o gerador baixa as ferramentas de compilação (o LLVM e o SDK do Windows); quem já gerou outro port não baixa de novo.
 
 ## Perguntas frequentes
 
@@ -64,7 +64,7 @@ Baixe este repositório (botão *Code > Download ZIP*, ou `git clone`) numa past
 
 **Por que a geração demora mais que nos outros ports?** Boa parte do código do Onimusha 3 não está no executável: o jogo carrega do disco blocos de código para cada área. O gerador traduz também esses blocos (são 188, tirados da sua ISO).
 
-**Roda no Linux ou no SteamOS?** Os scripts estão no repositório, mas este jogo ainda não foi testado no Linux. Avisamos nas novidades quando passar no teste.
+**Roda no Linux ou no SteamOS?** Sim, pelo Proton, no mesmo estágio do Windows (em desenvolvimento). Testamos num portátil com Linux (Legion Go S): gera do zero, roda a abertura e a cena de Paris com som, e o save state salva e carrega; o salvamento no espelho ainda não foi testado no Linux. Na cena de Paris o portátil fica em ~15 quadros por segundo.
 
 ## Licença e créditos
 
@@ -78,6 +78,6 @@ Baixe este repositório (botão *Code > Download ZIP*, ou `git clone`) numa past
 
 A **native PC port** of *Onimusha 3: Demon Siege* (PlayStation 2, 2004) by **static recompilation** with the project's own PS2 engine. **Work in progress**, playable in our tests with engine 0.1.43 (intro, movies, the Paris scene and the start of the game at Honnoji temple, with sound; saving at the save mirror and loading from the main menu work, and save states work). Known issue: after loading a save from the main menu, the save screen background looks striped (saving still works). You will need your own copy of the **American** release (SLUS-20694, Redump "Onimusha 3 - Demon Siege (USA)") as an .iso. *Onimusha* is a trademark of Capcom; this is a non-commercial fan project, not affiliated with or endorsed by Capcom.
 
-**Platforms:** Windows 10/11 (install Visual Studio 2022 Build Tools with C++ and CMake, then run `gerar.cmd` and play with `jogar.cmd`). Linux / SteamOS scripts are included but this game has not been tested on Linux yet. Measured on PC 1 (Ryzen 7 9800X3D, RTX 5080): 60 fps in the Honnoji courtyard, 30 in front of the main hall, 20 in the Paris scene of the intro. Machines not listed are not measured yet.
+**Platforms:** Windows 10/11 (install Visual Studio 2022 Build Tools with C++ and CMake, then run `gerar.cmd` and play with `jogar.cmd`). Linux / SteamOS through Proton at the same stage (in development; tested with GE-Proton 11 on a Legion Go S: generates from scratch, runs the intro and the Paris scene with sound, save states save and load; saving at the mirror not tested on Linux yet; ~15 fps in the Paris scene). Measured on PC 1 (Ryzen 7 9800X3D, RTX 5080): 60 fps in the Honnoji courtyard, 30 in front of the main hall, 20 in the Paris scene of the intro. Machines not listed are not measured yet.
 
 **How it is made:** Otavix is a non-profit fan project developed with the help of AI assistants (Anthropic's Claude), which write and test much of the code under the author's direction. Every release is tested before it is published, and player reports feed the same loop.
