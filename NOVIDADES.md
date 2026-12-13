@@ -3,6 +3,17 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt) e inglês (### en). As mais novas ficam em cima.
 
+## 13/12/2026 · 0.1.1
+### pt
+- **Processador de geometria (VU1) nativo:** o gerador traduz os microprogramas do VU1 do jogo para código nativo (antes rodavam num interpretador). No PC de teste a cena de abertura em Kyoto foi de 20 para 60 fps e o jogo fica entre 57 e 60 fps.
+- **Motor PS2 0.1.45:** o motor passa a ler o processador de geometria (VU1) também de arquivos do disco, lê imagens da parte gráfica pelo canal de vídeo sem travar e corrige a leitura de arquivos do disco. Neste jogo, nos testes (Windows e Linux), salvar e carregar seguem funcionando e o jogo segue igual.
+### en
+- **Native geometry processor (VU1):** the generator translates the game's VU1 microprograms into native code (they used to run in an interpreter). On the test PC the Kyoto intro scene went from 20 to 60 fps and gameplay stays between 57 and 60 fps.
+- **PS2 engine 0.1.45:** the engine can now read the geometry processor (VU1) code from the disc's files too, reads images back from the graphics chip through the video channel without stalling, and fixes reading files from the disc. In this game, in testing (Windows and Linux), saving and loading still work and the game behaves the same.
+### es
+- **Procesador de geometría (VU1) nativo:** el generador traduce los microprogramas del VU1 del juego a código nativo (antes iban en un intérprete). En el PC de prueba la escena de introducción en Kioto pasó de 20 a 60 fps y el juego se mantiene entre 57 y 60 fps.
+- **Motor PS2 0.1.45:** el motor ahora también lee el código del procesador de geometría (VU1) de los archivos del disco, lee imágenes de la parte gráfica por el canal de vídeo sin trabarse y corrige la lectura de archivos del disco. En este juego, en las pruebas (Windows y Linux), guardar y cargar siguen funcionando y el juego sigue igual.
+
 ## 08/12/2026 · 0.1.0
 ### pt
 - **Jogável no Windows (em desenvolvimento):** a abertura, os filmes, a cena de Paris e o início do jogo no templo Honnoji rodam com o motor PS2 0.1.43, com imagem e som. Nos testes, salvar no espelho de save e carregar pelo menu principal funcionaram, e o save state salva e carrega. Ainda em teste: o restante do jogo.
